@@ -9,7 +9,7 @@
 import axios from 'axios';
 
 const API = axios.create({
-  baseURL: import.meta.env.VITE_API_URL || 'https://ai-mock-interview-server-gv0x.onrender.com',
+  baseURL: import.meta.env.VITE_API_URL || 'https://ai-mock-interview-server-gv0x.onrender.com/api',
 });
 
 // Attach JWT token to every request
